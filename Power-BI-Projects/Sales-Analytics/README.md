@@ -1,46 +1,45 @@
-# Super Store Sales Analytics Dashboard
+# Superstore Sales Analytics — Power BI
 
-## Project Overview
+## Project objective
 
-An interactive Power BI dashboard built to analyze sales performance, profitability, customer segments and regional business trends.
+Explore retail sales and profitability to help business users compare performance across regions, product categories, customer segments and time.
 
-## Tools & Technologies
+## Tools
 
-- Microsoft Power BI
+- Power BI Desktop
 - Power Query
 - DAX
-- CSV Dataset
+- CSV source data
 
-## Dashboard Preview
+## Dashboard contents
 
-![Sales Dashboard](Sales-Dashboard-Preview.png)
+- KPI cards: sales, profit, average sales, orders and customers
+- Regional and segment comparisons
+- Monthly sales and profit trends
+- Category and shipping-mode analysis
 
-## Key Performance Indicators
+## Files in this folder
 
-- Total Sales
-- Total Profit
-- Average Sales
-- Total Orders
-- Total Customers
+| File | Purpose |
+|---|---|
+| [Power BI report](SALES_DATA_ANALISYS.pbix) | Editable Power BI dashboard |
+| [Source dataset](SuperStore_Sales_Dataset.csv) | Retail transaction-level data |
+| [Dashboard preview](Sales-Dashboard-Preview) | Preview image asset |
 
-## Key Analysis
+## How to explore
 
-- Sales by Region
-- Sales by Segment
-- Monthly Sales Trends
-- Monthly Profit Trends
-- Sales by Category
-- Sales by Ship Mode
+1. Download the PBIX file and open it in Power BI Desktop.
+2. If Power BI requests the source, point it to the CSV file in this folder.
+3. Refresh the data and use the report filters to explore the business questions.
+4. See the [SQL analysis project](../../../SQL-Projects/Superstore-SQL-Analysis/) for equivalent SQL practice.
 
-## Business Insights
+## Business questions
 
-- West region generates the highest profit and orders.
-- South region has the lowest order volume.
-- Furniture category has the lowest profitability.
-- March, September and November record high sales.
+- Which regions contribute the most sales and profit?
+- How does performance change over time?
+- Which categories and sub-categories are less profitable?
+- How do customer segments and shipping modes compare?
 
-## Project Files
+## Important note
 
-- Power BI Dashboard (.pbix)
-- Original Dataset (.csv)
-- Dashboard Preview (.png)
+This repository contains the report and source data. Validate the displayed figures after refreshing the PBIX against the included CSV before using them in a business presentation.
