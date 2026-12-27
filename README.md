@@ -1,54 +1,40 @@
 # Data Analytics Portfolio
 
-Welcome to my data analytics portfolio. I use data to understand business performance, identify trends, and communicate actionable insights through dashboards and reports.
+Welcome! This repository showcases practical work in **Data Analytics, MIS Reporting and Business Intelligence**.
 
-## About Me
+I focus on analyzing business data, building clear reports and communicating insights that can support operational and management decisions.
 
-I am building practical skills in **Data Analytics, MIS Reporting, and Business Intelligence**. My focus is on turning raw business data into clear reports that support better decisions.
+## Skills and tools
 
-## Tools & Skills
+- **Excel:** data cleaning, formulas, PivotTables and MIS reporting
+- **Power BI:** interactive dashboards, KPI cards and data visualization
+- **SQL:** filtering, grouping, aggregations, CTEs and ranking
+- **Automation:** Google Apps Script fundamentals
+- **Business reporting:** sales trends, profitability and performance analysis
 
-| Area | Skills / Tools |
-|---|---|
-| Data analysis | Microsoft Excel, data cleaning, KPI reporting |
-| Business intelligence | Power BI, dashboard design, data visualization |
-| Querying | SQL fundamentals |
-| Automation | Google Apps Script |
-| Reporting | MIS reports, sales analysis, performance tracking |
+## Featured projects
 
-## Featured Project
+### 1. Superstore Sales Analytics — Power BI
+An interactive retail analytics report exploring sales, profit, regions, product categories and monthly trends.
 
-### Superstore Sales Analysis — Power BI
+[Open Power BI project](Power-BI-Projects/Sales-Analytics/)
 
-A business-focused analysis of retail sales data, designed to explore sales and profitability across regions, product categories, and time periods.
+### 2. Superstore Business Analysis — SQL
+A practical SQL Server project using the same Superstore dataset. Includes KPI analysis, regional comparisons, monthly trends, loss-making sub-categories and customer rankings.
 
-**Business questions explored**
-- Which regions contribute the most sales, orders, and profit?
-- How does performance change month by month?
-- Which product categories need attention from a profitability perspective?
-- What trends can help managers make better business decisions?
+[Open SQL project](SQL-Projects/Superstore-SQL-Analysis/)
 
-**Tools:** Power BI, Excel / CSV
+## Current learning focus
 
-> Project files and dashboard documentation are maintained in this repository. Please refer to the project files for the latest version.
-
-## Other Areas I Am Building
-
-- **MIS Reporting:** daily and monthly sales reports, employee performance summaries, and operational KPIs.
-- **SQL Analysis:** filtering, grouping, aggregations, conditional logic, and ranking.
-- **Business Dashboards:** practical reporting for retail and service businesses.
-
-## What I Am Learning
-
-- Power BI data modeling and DAX
-- Power Query for data cleaning and transformation
+- Power BI data modeling, DAX and Power Query
 - SQL for business analysis
-- Dashboard storytelling and actionable insights
+- Excel-based MIS reporting and automation
+- Dashboard storytelling and business recommendations
 
-## Connect
+## Contact
 
 - GitHub: [@Ajay-Yogi-data-analyst-779](https://github.com/Ajay-Yogi-data-analyst-779)
 
 ---
 
-*This portfolio is continuously updated as I complete and improve practical analytics projects.*
+*Projects are continuously improved as I validate results, add documentation and build new practical examples.*
